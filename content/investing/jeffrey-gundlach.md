@@ -6,9 +6,91 @@ draft: False
 
 # Jeffrey Gundlach
 
-Jeffrey Gundlach, colloquially known as the "Bond King" is the founder of the DoubleLine Capital investment firm.
+Jeffrey Gundlach, colloquially known as the "Bond King", is the founder of the DoubleLine Capital investment firm.
 
 He speaks frequently and this post summarizes his talking points.
+
+## Part 2-Jeff Gundlach on Coming Breakdown, Stocks, Bond Revolt, Pensions -What Keeps Him Up at Night
+
+[Link](https://www.youtube.com/watch?v=T_mVaS01F-I)
+
+He doesn't think committees are a good idea.  He prefers having a CIO and a final decision maker.  He doesn't like the Kevin Warsh task forces, which are committees.
+
+He thinks Kevin Warsh is trying to buy time.  It's possible that core inflation will be around 2.5% come March/April next year as some big numbers roll off.
+
+It's possible that the Fed is looking to make new task forces so they can create a new inflation index that lets them get to 2%.  The Fed has done this in the past.  They made core inflation, then super-core inflation, etc.
+
+He thinks the dollar will go down in the next recession.  They own local currency bond funds cause he thinks the dollar will go down vs emerging market currencies.
+
+Core CPI was stable for decades and Gundlach doesn't think we're going back to that world, especially with egregious overborrowing from basically every developed nation.
+
+If Gundlach were in charge, he would cut the budget deficit in half every year.  He would significantly restructure the entitlements.
+
+He expects a lot more multigenerational households over the next 20 years.  Some retirees will be broke and other kids will be broke.
+
+He thinks Anthropic and OpenAI are trying to get a government provided moat.
+
+There is a lot of money coming into AI from index funds.
+
+He thinks that buying the US index will be a big regret story over the next decade.  He believes in the equal weighted US equity portfolio.  This gives you 0.2% in SpaceX, not 20% in SpaceX.
+
+One of the worst calls he ever made was shorting the NASDAQ on September 30, 1999 because it subsequently went up 80%.  It's very hard to time during manias.
+
+Gundlach thinks we are in a mania phase.  New debt issuances like SpaceX and Oracle are failing to "hold-rating".  They're not trading at interest rates commensurate with their rating.
+
+Current allocation:
+
+* 30% equal weighted S&P
+* 30% bonds.  7% with a duration of 2 and half in local currency emerging market
+* 20% in real assets.  Bloomberg commodity and gold.  He's in gold miners.
+* 20% in dry powder.  Duration of 2-3 with low corporate credit exposure.
+
+Risk free asset now is residential MBSs that were issued 4-5 years ago because they have tremendous equity.
+
+He wants to be liquid for better buying opportunities that will come.
+
+He's right around 70% of the time.  He's been wrong for 13-14 years in his career.
+
+It seems like societal fracture is gaining a lot of momentum.  He has rural self-sustaining property as a plan B.  Social Security and Medicare will not be easily fixed.  The fundamental problem is that everyone wants to take more out of the system than they put in.
+
+## Jeff Gundlach Opens Up on the Next Financial Crisis, Private Credit, AI, and Interest Rates -Part 1
+
+[Link](https://www.youtube.com/watch?v=iW5cijeoWyk)
+
+He became suspicious of private credit when he ran across a client that owned 8 private credit funds, each of which owned the same loan.  One of them had it marked at 95 and another one has it marked at 8.
+
+Oracle bonds are trading a lot lower than their rating.  Oracle was at BBB- and immediately started trading wider at 100bp and is now trading at B-.  This reminds him of subprime.
+
+He thinks a private credit portfolio would be lucky to be valued at 65-70 cents on the dollar and he's not seeing those valuations, so there are a lot of hidden losses.
+
+Private credit took off in 2021 cause public markets were so bad.
+
+There is tremendous demand for AI financing, but it's hard to assess the payback.
+
+When he sees this type of market, he just says "no".
+
+He does not believe that US rates will go back to zero.
+
+US debt went from $40 trillion in late August to $40.5 trillion in late October... that's a $3 trillion a year pace.
+
+He worries that there will be a day of reckoning and there will only be two options:
+
+1. print the money
+2. restructure the debt
+
+He felt like we hit peak AI enthusiasm in June/July 2026.
+
+Spreads are observably widening since June/July.
+
+He thinks long term Treasuries will go to 6% and they will start competing with stock market dollars.
+
+The stock market is very overvalued and concentrated.  Shiller CAPE got to 42 and the stock market has never had a positive forward 10 year rate of return at these Shiller CAPE levels.
+
+He likes equal weighted stock market investments.
+
+He doesn't think the dollar will go up in the next recession, which would be a break from history.
+
+In 2016, some long term government interest rates were negative and Gundlach characterized this as a mass psychosis.
 
 ## Jeffrey Gundlach: Ready, Aim, Aim, Aim, Aim | CNBC
 
@@ -55,9 +137,9 @@ The Fed isn't going to raise rates 75bp.  That was worrying the stock market, bu
 
 Foreign / European stock markets continue to be good performers.
 
-Dollar has has a triple top - 2017, 2020, 2022.
+Dollar has a triple top - 2017, 2020, 2022.
 
-It's amazing the emerging markets equities are doing as well as they're doing given the carnage in the emerging markets bonds.  If the dollar index falls below 102, he think that's the signal to buy emerging markets.
+It's amazing that emerging markets equities are doing as well as they're doing given the carnage in the emerging markets bonds.  If the dollar index falls below 102, he thinks that's the signal to buy emerging markets.
 
 He still hasn't bought emerging market equities.
 
@@ -87,7 +169,7 @@ Everyone expects a 50bp rate hike next week.
 
 For the past 25 years, the Fed Funds rate was guided by the 2 year Treasury, until now.  Fed is well behind the curve right now.
 
-Yield curve in inverted, which is usually followed with a recession 12-18 months later.  Gundlach expects a recession in 2023.
+Yield curve is inverted, which is usually followed by a recession 12-18 months later.  Gundlach expects a recession in 2023.
 
 Gundlach thinks inflation will come down.  Inflation is currently at 8.5%.
 
@@ -103,9 +185,9 @@ MSCI Europe is outperforming the S&P 500 this year.
 
 The Fed follows the 2 year Treasury.
 
-The Fed is way behind.  Gundlach though Powell did an alright job this time.
+The Fed is way behind.  Gundlach thought Powell did an alright job this time.
 
-For now, rates are still really accomodating and the Fed isn't shrinking the balance sheet.
+For now, rates are still really accommodating and the Fed isn't shrinking the balance sheet.
 
 The market will roll over once the Fed raises rates a few more times.
 
@@ -121,15 +203,15 @@ He's guessing around high 5% inflation in 2022.
 
 He doesn't see the Fed engineering a soft landing.  The balance sheet tapering will be met with a significant headwind for the S&P 500.
 
-He doesn't think the NASDAQ is the place to be.  He thinks avoiding momentum / growth equities.
+He doesn't think the NASDAQ is the place to be.  He recommends avoiding momentum / growth equities.
 
 He also thinks investors should gradually start investing in emerging markets.  He thinks they'll be a strong performer for a multi-year horizon.
 
 He still hasn't bought emerging market equities.  You need the dollar to go down for the emerging market trade to work.  You want to buy the emerging market trade for your "grandkid's college education".
 
-Long term we're still were in a debt disaster sitution and the only way out is to monetize or to default and this will always be the case, the mathematics just don't work.
+Long term we're still in a debt disaster situation and the only way out is to monetize or to default and this will always be the case, the mathematics just don't work.
 
-We're paying of 168 trillion in unfunded liabilites with a $24 trillion nominal GDP.  Numbers just don't add up.
+We're paying off $168 trillion in unfunded liabilities with a $24 trillion nominal GDP.  Numbers just don't add up.
 
 This is coming in the next recession and that's when the dollar will go down.
 
@@ -167,7 +249,7 @@ The dollar index is up at a local high.
 
 Gundlach does not think that the Fed will back off.
 
-25bp rate high is a guarantee in March (could be 50bp) and thinks there will be at least 4 rate hikes in 2022.
+25bp rate hike is a guarantee in March (could be 50bp) and thinks there will be at least 4 rate hikes in 2022.
 
 Everything is balanced on zero interest rates and quantitative easing of 120 billion per month.
 
@@ -177,16 +259,16 @@ There is going to be a recession at low interest rates so the only option the go
 
 Gundlach expects the Biden administration to respond with a huge stimulus package for the next recession.  They always need to be bigger.  It's going to be huge and it'll cause inflation.
 
-We have $165 trillion dollars of unfunded liabilities in the United States.  We have a $24 trillion dollar nominal GDP.
+We have $165 trillion of unfunded liabilities in the United States.  We have a $24 trillion nominal GDP.
 
 Two ways to deal with these huge unfunded liabilities:
 
 * restructure them
 * devalue them
 
-The inflation numbers at the gas pump, on heating bills, and at the grocery store is going to be much larger than people are expecting.
+The inflation numbers at the gas pump, on heating bills, and at the grocery store are going to be much larger than people are expecting.
 
-Gundlach doesn't think neither Biden or Trump will win the election.  There may be three candidates and no electoral college winner.
+Gundlach doesn't think either Biden or Trump will win the election.  There may be three candidates and no electoral college winner.
 
 He thinks emerging markets will outperform US equities for some time in the future.  He recommends dollar cost averaging from US stocks into emerging markets.  Looking forward around 5 years for now.
 
@@ -212,7 +294,7 @@ We're at 7.5% inflation.  Kind of feels like we might be going to double digits.
 
 He's never seen the Fed engineer a soft landing before.
 
-Gundlach thinks the Fed will have to raise rate more than the market thinks.  They'll probably keep rising rates till something breaks.
+Gundlach thinks the Fed will have to raise rates more than the market thinks.  They'll probably keep raising rates till something breaks.
 
 We're starting to see some recessionary indicators.
 
@@ -240,13 +322,13 @@ He hasn't bought emerging market equities yet, but he's getting close.  It's OK 
 
 US value is way cheap compared to US growth.  Value right now is as cheap as it was in 1976 vs growth.
 
-US was outperforming massively.  Not it's slightly underperforming.  Momentum has reversed.  The relentless trend has shows signs of reversing.
+US was outperforming massively.  Now it's slightly underperforming.  Momentum has reversed.  The relentless trend has shown signs of reversing.
 
 The dollar is holding up and might push up a little higher, but once it reverses, and it will, you will really see the foreign outperformance.
 
 Dollar trends tend to go for 8 years.  Got 3-6 years of having a weak dollar.  There will probably be a 4-5 year period of foreign outperformance.
 
-There are going to be big moves when the outsized valuation discrepencies normalize.
+There are going to be big moves when the outsized valuation discrepancies normalize.
 
 He expects stability in the near term for US equities.
 
@@ -266,19 +348,19 @@ He hasn't bought emerging market equities yet, but he's getting close.  It's OK 
 
 US value is really cheap now vs US growth.  You also see this in developed markets.
 
-The relentless trend of US outperformance is alreading showing signs of reversing momentum.
+The relentless trend of US outperformance is already showing signs of reversing momentum.
 
 ## Jeffrey Gundlach interview - Yahoo Finance 1-4-22
 
 [Link](https://www.youtube.com/watch?v=jkZNZah0Z4k&ab_channel=DoubleLineCapital).
 
-When Fed buy bonds (quantitative easing), then yields go up.
+When the Fed buys bonds (quantitative easing), then yields go up.
 
 Fed is talking about getting out of the quantitative easing business as early as March.
 
 The yield curve is giving a recession signal.  Yields are going up at the short end and down at the long end.
 
-Gundlachs law of financial physics: the relationship between the Fed's balance sheet and the market cap of the S&P 500 index.
+Gundlach's law of financial physics: the relationship between the Fed's balance sheet and the market cap of the S&P 500 index.
 
 The valuation of stocks is also worrisome.  The CAPE ratio is high.  ROW CAPE is around half of the US CAPE.
 
@@ -294,7 +376,7 @@ Houses are surprisingly affordable right now because mortgage rates are so low.
 
 By 2023, it seems pretty likely that we'll have a recession.
 
-In 2018, the Fed stopped QE, started quantitative tightening, and started raising interest rates which cause an instantaneous bear market.  This was "double barreled" tightening.
+In 2018, the Fed stopped QE, started quantitative tightening, and started raising interest rates which caused an instantaneous bear market.  This was "double barreled" tightening.
 
 We might be getting to the end game.  We're having to reverse at such low rates and the impacts of policy reversal are so powerful.
 
@@ -302,7 +384,7 @@ Michigan consumer confidence survey has really deteriorated.  People were flush 
 
 In the last 2 years, S&P is up 30% (from 2020 till end of 2021).  If you take out the 5 FAANG stocks, the return is 0% (the S&P 495 if you will).
 
-At some point in 2022, you should buy emerging markets because they are so cheap, but this recommendation isn't for the faint of heart.  EM stocks are so cheap compared to US stocked by historical standards.
+At some point in 2022, you should buy emerging markets because they are so cheap, but this recommendation isn't for the faint of heart.  EM stocks are so cheap compared to US stocks by historical standards.
 
 Gundlach thinks Social Security will go bust before 2030.
 
@@ -316,7 +398,7 @@ In the next recession, he expects the dollar to go down.
 
 The dollar peaked out in 2017 and managed a double top.
 
-He bought European stocks for the first time of 13 years in early 2021.
+He bought European stocks for the first time in 13 years in early 2021.
 
 The next big move is to enter emerging markets.
 
@@ -338,11 +420,11 @@ Real interest rate on the Fed Funds is -614 basis points!
 
 We're going to have to deal with the debt and the unfunded liabilities in our time.
 
-What if we didn't do quantitative easing and just went negative on Fed Funds rate.  What's the equivalent Fed Funds rate?  Accoring to the Atlanta Fed, the Fed Funds in this cases is -800 basis points.
+What if we didn't do quantitative easing and just went negative on the Fed Funds rate?  What's the equivalent Fed Funds rate?  According to the Atlanta Fed, the Fed Funds in this case is -800 basis points.
 
 Consumer sentiment is falling.  Consumers think it's a terrible time to buy a car (worst reading of all time).  Consumers also think it's a bad time to buy a house, even though interest rates are really low.
 
-The owners equivalent rent computation of the CPI leads to a lag effect.  Gundlack expects that the rise in housing prices in 2021 will be reflected in the CPI in 2022.
+The owners' equivalent rent computation of the CPI leads to a lag effect.  Gundlach expects that the rise in housing prices in 2021 will be reflected in the CPI in 2022.
 
 Gundlach expects economic problems by the second half of 2022.
 
@@ -350,9 +432,9 @@ Consumers think now is a great time to find a quality job.
 
 US equity market has really outperformed emerging market equities for the last 10 years.  Massive S&P outperformance compared to certain emerging markets in 2021.
 
-The dollar has strengthened, particularily against emerging market currencies.
+The dollar has strengthened, particularly against emerging market currencies.
 
-Gundlach's long term view is strongly dollar bearish.  He thinks the dollar will start going down in the second half of 2022, maybe 2023.  The twin deficit problem of the US will cause it to do down.
+Gundlach's long term view is strongly dollar bearish.  He thinks the dollar will start going down in the second half of 2022, maybe 2023.  The twin deficit problem of the US will cause it to go down.
 
 When the dollar goes down, you will see tremendous outperformance by non-US stocks.
 
@@ -380,7 +462,7 @@ The national debt has increased by 6 trillion.  Trade deficit has also increased
 
 We really haven't had any economic growth.
 
-Doubleline thinks we will end the year with 5%+ inflation and doesn't think inflation will go below 4% any time in 2022.
+DoubleLine thinks we will end the year with 5%+ inflation and doesn't think inflation will go below 4% any time in 2022.
 
 Wages have exploded at the low end for workers from 16-24.  They haven't risen for other workers.
 
@@ -390,7 +472,7 @@ Case-Shiller median home price is up 20% year-over-year in the United States.
 
 Stocks are still not overvalued vs government bonds.
 
-He recomends 12.5% cash and 25% stocks.
+He recommends 12.5% cash and 25% stocks.
 
 Likes European stocks because the dollar is going to go down and European stocks are really cheap compared to US stocks.
 
@@ -400,7 +482,7 @@ When the dollar starts to go down, then dollar based investors will have outsize
 
 Emerging market CAPE is half the US CAPE.
 
-There are lots of time in history when the emerging market CAPE was higher than the US CAPE.
+There are lots of times in history when the emerging market CAPE was higher than the US CAPE.
 
 Commodities are really strong.  Commodities could outperform significantly.  30-35% in commodities.
 
@@ -414,41 +496,41 @@ Gundlach started reading 1984 by George Orwell and it's very difficult because i
 
 Seems like Operation Warp Speed was a big success.  The vaccine rollout seems like a great action by the government, assuming there aren't unexpected long term effects of the vaccine.
 
-COVID responses the governemnt didn't do well:
+COVID responses the government didn't do well:
 
 * plexiglass barriers: it was clear that this virus was being spread through the air, not surfaces
 * banning outdoor stuff
 * government blindly spending, a large fraction of which was obviously corruption.  California admits to having tens of billions unaccounted for.
 
-Gundlach thinks we'll see a lot of evictions when the moritorium ends.  A lot of people won't pay their back rent.
+Gundlach thinks we'll see a lot of evictions when the moratorium ends.  A lot of people won't pay their back rent.
 
 Home prices are a leading indicator of rent and home prices are up 23% YoY.
 
-He's buillish on places that aren't currently hot.
+He's bullish on places that aren't currently hot.
 
 Hot places: Austin, Nashville, Boise
 
 Places Gundlach looked for property (cheaper cause they don't have herding mentality): New Mexico, Arizona, Wyoming, Colorado, Idaho.  Ultimately ended up buying in Alabama.
 
-Money give aways temporarily help the poorest, but help the uber-rich.  The middle class gets poorer from money printing.
+Money giveaways temporarily help the poorest, but help the uber-rich.  The middle class gets poorer from money printing.
 
-We had momentous shifts getting into these fiscal stimulus policies and transitioing out of them will not be smooth.
+We had momentous shifts getting into these fiscal stimulus policies and transitioning out of them will not be smooth.
 
 If you used housing prices in the CPI, then headline inflation would be 11%.
 
-Cambells Soup index is up to $1.00 from 0.85 a year ago.
+Campbell's Soup index is up to $1.00 from 0.85 a year ago.
 
-Nobody can find workers anymore.  In-and-out burger is paying $18 an hour.
+Nobody can find workers anymore.  In-N-Out Burger is paying $18 an hour.
 
 Every time we have a recession for the last 25 years, we add a new weapon to the arsenal.
 
 In the global financial crisis, the $85 billion for AIG was a lot.  Now that's nothing.
 
-The total government give aways are around $7 trillion, around 30% of GDP.  We got around 2% real growth for all this stimulus.
+The total government giveaways are around $7 trillion, around 30% of GDP.  We got around 2% real growth for all this stimulus.
 
 The Fed was buying $100 billion of bonds some days, it was insane.
 
-The Fed also had to bail out the corporate bond market cause it was completely disfunctional.  The amount of sellers was overwhelming the amount of buyers.
+The Fed also had to bail out the corporate bond market cause it was completely dysfunctional.  The amount of sellers was overwhelming the amount of buyers.
 
 The bailouts are good in the short term, but maybe not in the long term.  Credit cycles kill zombie companies.  Getting rid of the inefficient companies is important for capitalism.
 
@@ -456,7 +538,7 @@ Gundlach is disgusted that the Fed is operating in shameless violation of the Fe
 
 You have negative real rates of returns right now in the junk bond market, which is probably a first.
 
-Gundlach predicts a huge loss of democratic seats in the House of Representatives in 2022.
+Gundlach predicts a huge loss of Democratic seats in the House of Representatives in 2022.
 
 First stimulus was largely used to pay down debt and save.  Second one was the same.  Third one was spent.
 
@@ -466,7 +548,7 @@ In April 2021, it was the peak of the housing market, and nothing was for sale. 
 
 In April, he didn't see a single For Sale sign in Buffalo.  In July, he saw a lot of For Sale signs.
 
-Gundlach thinks the Fed is steathily doing yield curve control.
+Gundlach thinks the Fed is stealthily doing yield curve control.
 
 Seems like they're trying to cap the long Treasury yield at 2%.
 
@@ -492,13 +574,13 @@ GDP has a lot to do with buying Chinese goods through Amazon, which isn't really
 
 Gundlach expects a big fall off in military enlistments.
 
-70% of all casualties in the middle east were white middle class.  If you're going to discorage them from enlisting in the military, then they won't enlist.
+70% of all casualties in the Middle East were white middle class.  If you're going to discourage them from enlisting in the military, then they won't enlist.
 
 The US dollar has been the world's reserve currency cause the US is the world's biggest economy, reliable rule of law, and biggest military.
 
 China's economy will outpace the US economy before 2030.
 
-The Chinese GDP is real GDP, real production,  They usually have a surplus.  They have massive savings.
+The Chinese GDP is real GDP, real production.  They usually have a surplus.  They have massive savings.
 
 Given the twin deficit situation and the rise of China, it seems like the dollar is doomed.
 
@@ -512,7 +594,7 @@ The US has enjoyed the status of sole reserve currency for decades.  We also hav
 
 The strongest economy in the world, by far, has been the Chinese economy.
 
-The US economy has backed back with a lot of consumption, but a lot of the consumption is going to China.
+The US economy has bounced back with a lot of consumption, but a lot of the consumption is going to China.
 
 The US is starting to fall behind in economic growth.
 
@@ -534,15 +616,15 @@ Gundlach prefers stocks denominated in the Euro right now, maybe emerging market
 
 Gundlach doesn't think the Fed is serious about raising short term interest rates as long as they're doing quantitative easing.
 
-The Fed is clinging to the transitory inflation theory even though they've already been wrong.  They initially though 2-3 months, now they're thinking 6-9 months.
+The Fed is clinging to the transitory inflation theory even though they've already been wrong.  They initially thought 2-3 months, now they're thinking 6-9 months.
 
 The Fed's tapering will certainly be damaging for the stock market.
 
-Bond yield have counter intuitively fallen when the Fed has tapered historically.
+Bond yields have counterintuitively fallen when the Fed has tapered historically.
 
 The economic picture is really hard to define ever since the government got so involved in the economy.
 
-Employers are finding a hard time finding workers which is no surprise because people are making the same or more money by not working.
+Employers are having a hard time finding workers, which is no surprise because people are making the same or more money by not working.
 
 When the stimulus programs end, there will be a significant amount of economic destruction.
 
@@ -550,7 +632,7 @@ The stimulus is what's driving all the economic growth.
 
 Consumption isn't really GDP.  GDP is production.
 
-Once the stimulus start drying up, the party will be over, and we'll have to deal with a big hangover.
+Once the stimulus starts drying up, the party will be over, and we'll have to deal with a big hangover.
 
 Misery index = inflation + unemployment
 
@@ -572,7 +654,7 @@ As long as the stimulus goes on, the stock market can stay in highly overvalued 
 
 The US equity market outperformed the European equity market for a decade, but they started moving in lock-step starting in 2020.
 
-European equities are cheaper from a Shiller P/E/ perspective & a regular P/E perspective.
+European equities are cheaper from a Shiller P/E perspective & a regular P/E perspective.
 
 Recent dollar strengthening appears to be a counter trend move that may be nearing an end as we move into the end of 2021.
 
@@ -582,11 +664,11 @@ Bitcoin is a tool of speculation and it's a great trading vehicle if you want a 
 
 Bitcoin is a much better vehicle for speculation than gold.
 
-Emerging market equities are really cheap, but that's because COVID problem is more significant in emerging markets with mediocre healthcare systems.
+Emerging market equities are really cheap, but that's because the COVID problem is more significant in emerging markets with mediocre healthcare systems.
 
 Gundlach's #1 conviction over the next several years is that the dollar will go down.
 
-He's already rotated into European equities and will aggressively rotate into emerging market equities, he just thinks its too early for that right now.
+He's already rotated into European equities and will aggressively rotate into emerging market equities, he just thinks it's too early for that right now.
 
 Ultimately, he thinks gold will go a lot higher too, but it's in hibernation right now.
 
@@ -596,7 +678,7 @@ Ultimately, he thinks gold will go a lot higher too, but it's in hibernation rig
 
 We're at extremely high stock market valuations.
 
-Stocks are still cheap to bonds because the bong yield is so incredibly low.
+Stocks are still cheap to bonds because the bond yield is so incredibly low.
 
 It's getting hard for the Fed to talk about the inflation situation as transitory.
 
@@ -612,7 +694,7 @@ Some Fed officials are starting to admit that inflation will hang around longer 
 
 The dollar has been reasonably strong.
 
-Ultimately the size of our deficits (trade and budget) suggest that in the intermediate term, the dollar will fall pretty substantially.
+Ultimately the size of our deficits (trade and budget) suggests that in the intermediate term, the dollar will fall pretty substantially.
 
 In the near term, the dollar seems firm.
 
@@ -626,7 +708,7 @@ Businesses will have to pay people more to get workers.
 
 Wage inflation is hard to slow down once it starts.
 
-Businesses might need to start compete with governments at the low-end level of wages for workers.  This could lead to wage inflation.
+Businesses might need to start competing with governments at the low-end level of wages for workers.  This could lead to wage inflation.
 
 It was only 3 months ago they were predicting a transitory inflation high of 3%.
 
@@ -680,9 +762,9 @@ Dollar index (DXY) is around 90.
 
 He's neutral on the dollar in the short run, but very negative on the dollar in the long term.
 
-The current account + budget balance is highly correlated with the direction of the dollar.  Right now, the twin deficits are projecting that the dollar index should fall to below 70.  This have meaningful ramifications for investment allocation and portfolio performance.
+The current account + budget balance is highly correlated with the direction of the dollar.  Right now, the twin deficits are projecting that the dollar index should fall to below 70.  This has meaningful ramifications for investment allocation and portfolio performance.
 
-Home inventory is at record low levels.  There are some areas of the country where there are multiple real estate agents per homes for sale.  Some markets have 10x more real estate agents per home for sale!
+Home inventory is at record low levels.  There are some areas of the country where there are multiple real estate agents per home for sale.  Some markets have 10x more real estate agents per home for sale!
 
 The US equity market has outperformed the ROW very significantly since 2008.
 
@@ -714,7 +796,7 @@ He ultimately thinks gold will go a lot higher as commodities rise.
 
 [Video link](https://www.youtube.com/watch?v=iIsmjCUwwfA&t=552s&ab_channel=DoubleLineCapitalDoubleLineCapital).
 
-Sam Garza is hosting the chat.  He's been at Doubleline since the beginning.
+Sam Garza is hosting the chat.  He's been at DoubleLine since the beginning.
 
 Bond yields have come down pretty dramatically from the early 80s till now.
 
@@ -728,9 +810,9 @@ Real bond yield is now negative 250bp.
 
 Fed & Treasury Secretary (Janet Yellen) say the inflation rate is transitory.
 
-He has great respect for Stanley Drukenmiller.
+He has great respect for Stanley Druckenmiller.
 
-We're in uncharted waters now in the same way we were in uncharted waters 1984.
+We're in uncharted waters now in the same way we were in uncharted waters in 1984.
 
 The long bond bottomed at 1.00%.
 
@@ -752,17 +834,17 @@ If you want to believe that inflation is transitory, you have to believe that th
 
 If the government stops distributing free money, then the economy would collapse.
 
-The CPI uses "owners equivalent rent", but if they used home prices instead, then the CPI would have been 8%.
+The CPI uses "owners' equivalent rent", but if they used home prices instead, then the CPI would have been 8%.
 
 He thinks Dogecoin & GameStop are obvious manias.
 
-There is incredible inconsistency in the movement of the main stock market averages recently.  The Dow it up and the Nasdaq is down.  Or the S&P 500 is down and the Nasdaq is flat.
+There is incredible inconsistency in the movement of the main stock market averages recently.  The Dow is up and the Nasdaq is down.  Or the S&P 500 is down and the Nasdaq is flat.
 
 He is super bearish on the US dollar.  "The dollar is doomed with the policies that are currently being enacted".
 
 Trade deficit is expanding and the budget deficit is more than expanding - it's exploding.  Both factors are quite negative for the dollar.
 
-They have a more positive view on European stocks compared to American stocks since Doubleline was started 12 years ago.
+They have a more positive view on European stocks compared to American stocks since DoubleLine was started 12 years ago.
 
 The dollar has benefited from being the reserve currency of the world.  It seems clear that China would like a seat at the table of being the world's reserve currency.
 
@@ -804,7 +886,7 @@ When the Fed grows their balance sheet, the S&P 500 index goes up.
 
 The CPI came in at 4.2% YoY.
 
-About a third of last months personal disposable income was given by the government.
+About a third of last month's personal disposable income was given by the government.
 
 Government has a deficit that's 30% of GDP.
 
@@ -820,9 +902,9 @@ The stimulus checks are starting to feel like they're not going away.  Gavin New
 
 In NY and California, a lot of people are getting $57k a year, tax free, for not working.
 
-Gudlach bought a used truck with 8,000 miles on it, haha, dude is a billionaire.
+Gundlach bought a used truck with 8,000 miles on it, haha, dude is a billionaire.
 
-Feels to him that the market started worrying about inflation this week.  He thinks that inflation will still go up for the next few months.  It if keeps going up in the fall, then people will really get worried.
+Feels to him that the market started worrying about inflation this week.  He thinks that inflation will still go up for the next few months.  If it keeps going up in the fall, then people will really get worried.
 
 The Fed is most content when the inflation rate is higher than all the interest rates, across the yield curve.
 
@@ -850,7 +932,7 @@ He likes Emerging Market equities longer term.  He thinks they'll do well, but p
 
 [Video link](https://www.youtube.com/watch?v=gy65QvvsXPI&t=555s&ab_channel=DoubleLineCapital).
 
-Capital gains tax for those making more a million in California will be 57% with president Biden's new proposal.
+Capital gains tax for those making more than a million in California will be 57% with President Biden's new proposal.
 
 % of personal income made up by government transfer payments went from 6% in the 60s to ~18% post the Global Financial Crisis to 27% in 2021.
 
@@ -880,7 +962,7 @@ It's "virtually certain" that the dollar is going down.
 
 Commodity prices have skyrocketed in the last year.  It's very rare to see a linear upwards move in commodities over a sustained period.
 
-He thinks the Fed wants headline inflation to rise.  Doubleline thinks there is a chance to get the CPI year-over-year (YoY) up to 4% in the next few months (most recent reading was 2.6%).
+He thinks the Fed wants headline inflation to rise.  DoubleLine thinks there is a chance to get the CPI year-over-year (YoY) up to 4% in the next few months (most recent reading was 2.6%).
 
 NASDAQ 100 has relatively outperformed the broad S&P 500 index by 3x.  There has been a huge outperformance of tech.  The US stock market has vastly outperformed the rest of the world.
 
@@ -891,7 +973,7 @@ He believes a lot of the 10 year trends might start reversing and this might sta
 * Commodities start rising
 * European stock market outperforms US stock market
 
-He's allocated from American stocks to European stocks at Doubleline for the first time in the history of the firm.
+He's allocated from American stocks to European stocks at DoubleLine for the first time in the history of the firm.
 
 The technology sector is 6% of nominal GDP, 2% of employment, and 38% of the S&P 500 index (November-December 2020 numbers).
 
